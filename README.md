@@ -1,21 +1,24 @@
-## 💫 About Me
-🔭 Working on data science and ML projects  
-🤝 Open to collaborating on analytics and forecasting  
-💬 Ask me about Python, customer segmentation and prediction  
-📫 Reach me: dallenrich2002@gmail.com
+## 👋 Hi, I'm Dallenrich
+I build projects that start with one question: **"Can data fix this?"**
 
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](your-linkedin-url)
+## 🧪 Why I built these
 
-## 💻 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+### 🍱 [Cloud Kitchen Demand Forecasting](https://github.com/Dallenrich/cloud-kitchen-demand-forecasting)
+Food cooked on guesswork often ends up in the bin. I wanted to forecast demand to cut that waste, and used it to learn data engineering along the way.
 
-## 📊 GitHub Stats
-![Stats](https://github-stats-extended.vercel.app/api?username=Dallenrich&show_icons=true&theme=tokyonight)
+### 🛒 [Order Cancellation Prediction](https://github.com/Dallenrich/order-cancellation-prediction)
+A cancelled order means wasted effort for everyone. What if we could see it coming and act first?
 
-![Streak](https://streak-stats.demolab.com?user=Dallenrich&theme=tokyonight)
+### 🎯 [RFM Analysis](https://github.com/Dallenrich/RFM-analysis)
+Not every customer needs the same message. I grouped them by how recently, how often and how much they buy.
 
-![Languages](https://github-stats-extended.vercel.app/api/top-langs?username=Dallenrich&layout=compact&theme=tokyonight)
+### 🏏 [IPL Agent](https://github.com/Dallenrich/IPL-Agent)
+Cricket debates never end, so I built an agent to bring data into them.
+
+## 🧰 My toolbox
+**Code:** Python · R · SQL  
+**Data & ML:** pandas · scikit-learn · Databricks · Excel  
+**Workspace:** VS Code · PyCharm · Jupyter · Git
+
+## 📫 Let's talk
+[LinkedIn](https://www.linkedin.com/in/dallenrich2002/) · dallenrich2002@gmail.com
